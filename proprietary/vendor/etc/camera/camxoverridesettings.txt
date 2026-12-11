@@ -16,3 +16,4 @@ enableSensorHWSync=TRUE
 multiCameraEnable=TRUE
 enableNCSService=TRUE
 overrideGPURotationUsecase=1
+maxNonHfrFps=60
